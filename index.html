@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadiq Katagum - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="login-container">
+            <!-- Left Panel -->
+            <div class="left-panel">
+                <div class="logo-container">
+                    <div class="logo-placeholder">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h2>SMK</h2>
+                    </div>
+                    <h1>Welcome Back Sadiq Katagum</h1>
+                    <p>Login to access your student portal.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-book"></i>
+                            <span>Access Course Materials</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>View Grades & Reports</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Check School Calendar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Panel (Login Form) -->
+            <div class="right-panel">
+                <div class="form-container">
+                    <h2>Student Login</h2>
+                    <p class="subtitle">Enter your credentials to continue</p>
+                    
+                    <form id="loginForm">
+                        <div class="input-group">
+                            <label for="username">
+                                <i class="fas fa-user"></i> Student ID / Email
+                            </label>
+                            <input type="text" id="username" name="username" placeholder="Enter your student ID or email" required>
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="password">
+                                <i class="fas fa-lock"></i> Password
+                            </label>
+                            <div class="password-container">
+                                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                                <button type="button" id="togglePassword" class="password-toggle">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="remember-forgot">
+                            <div class="remember">
+                                <input type="checkbox" id="remember" name="remember">
+                                <label for="remember">Remember me</label>
+                            </div>
+                            <a href="#" class="forgot-link">Forgot Password?</a>
+                        </div>
+                        
+                        <button type="submit" class="login-btn">
+                            <i class="fas fa-sign-in-alt"></i> Login to Portal
+                        </button>
+                        
+                        <div class="divider">
+                            <span>or continue with</span>
+                        </div>
+                        
+                        <div class="social-login">
+                            <button type="button" class="social-btn google">
+                                <i class="fab fa-google"></i> Google Account
+                            </button>
+                            <button type="button" class="social-btn microsoft">
+                                <i class="fab fa-apple"></i> Apple ID
+
+                            </button>
+                        </div>
+                        
+                        <div class="signup-link">
+                            New student? <a href="#">Sign Up</a>
+                        </div>
+                    </form>
+                    
+                    <div class="message" id="message"></div>
+                </div>
+                
+                <div class="footer">
+                    <p>© 2026 School Portal. For authorized users only.</p>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Help Center</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
